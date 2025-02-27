@@ -1,1 +1,1 @@
-Dokumentasjon for SEB konfigurasjon
+![image](https://github.com/user-attachments/assets/d9005bdf-2afe-4905-a930-848d923e6fac)
