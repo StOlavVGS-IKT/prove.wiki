@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/dbe2d210-7eb3-458b-8c68-f85f42a5b545)
 
-**Under nettverk Filter så står følgende: **
+**Under nettverk Filter så står følgende:**
 
 For Forms:
 1. https://forms.office.com/*   -  Allow
@@ -37,6 +37,6 @@ For Microsoft Authenticator:
 For Prøve modus sider: 
 1. prove.stolav.net   -  Allow
 
-
+Lexin sine lenker er også lagt inn. se lexin sin dokumentasjon
 
 ![image](https://github.com/user-attachments/assets/1ded1ddd-2de7-4356-842f-4cdeda0e0677)
