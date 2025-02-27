@@ -2,7 +2,7 @@
 
 **Administrator password** = Passord for å låse ned konfigurasjons filen
 
-**Quit/unlock password ** = Passord som benyttes for å avslutte prøve modusen
+**Quit/unlock password** = Passord som benyttes for å avslutte prøve modusen
 
 ![image](https://github.com/user-attachments/assets/d9005bdf-2afe-4905-a930-848d923e6fac)
 
