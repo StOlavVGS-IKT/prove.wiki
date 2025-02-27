@@ -2,7 +2,7 @@
 
 **Administrator password** = Passord for å låse ned konfigurasjons filen
 
-**Quit/unlock password **= Passord som benyttes for å avslutte prøve modusen
+**Quit/unlock password ** = Passord som benyttes for å avslutte prøve modusen
 
 ![image](https://github.com/user-attachments/assets/d9005bdf-2afe-4905-a930-848d923e6fac)
 
@@ -14,7 +14,7 @@
 
 ![image](https://github.com/user-attachments/assets/dbe2d210-7eb3-458b-8c68-f85f42a5b545)
 
-Under nettverk Filter så står følgende: 
+**Under nettverk Filter så står følgende: **
 
 For Forms:
 1. https://forms.office.com/*   -  Allow
