@@ -1,1 +1,1 @@
-Welcome to the prove wiki!
+Dokumentasjon for dette prosjektet
