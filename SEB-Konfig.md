@@ -37,6 +37,6 @@ For Microsoft Authenticator:
 For Prøve modus sider: 
 1. prove.stolav.net   -  Allow
 
-Lexin sine lenker er også lagt inn. se lexin sin dokumentasjon
+Lexin sine lenker er også lagt inn. se lexin sin dokumentasjon https://lexin.oslomet.no/#/mode=exam&ui-lang=nbo
 
 ![image](https://github.com/user-attachments/assets/1ded1ddd-2de7-4356-842f-4cdeda0e0677)
