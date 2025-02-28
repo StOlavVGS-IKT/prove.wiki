@@ -36,6 +36,8 @@ For Microsoft Authenticator:
 
 For Prøve modus sider: 
 1. prove.stolav.net   -  Allow
+2. + url spesifikke for fylket.   -  Allow
+
 
 Lexin sine lenker er også lagt inn. se lexin sin dokumentasjon https://lexin.oslomet.no/#/mode=exam&ui-lang=nbo
 
